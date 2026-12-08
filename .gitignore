@@ -1,0 +1,5 @@
+dist/
+*.ipa
+xcuserdata/
+DerivedData/
+.DS_Store
