@@ -38,3 +38,4 @@ builder ios build --unsigned
 - A verified arm64, iphoneos, unsigned IPA is in `dist/`. A copy is in the root as `HelloItWorks.ipa`, the file the user installs.
 - After each build, copy the newest `dist/*.ipa` to `HelloItWorks.ipa` in the root.
 - The app has no real icon yet (the AppIcon set is empty). Add a 1024x1024 PNG to `Assets.xcassets/AppIcon.appiconset` and reference it in Contents.json.
+- 2026-12-08: The user installed the IPA with their signing app and confirmed it runs on their iPhone (dark mode, showing "Hello, it works!"). The whole Windows-to-cloud-to-sideload pipeline is proven.
