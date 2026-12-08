@@ -39,3 +39,8 @@ builder ios build --unsigned
 - After each build, copy the newest `dist/*.ipa` to `HelloItWorks.ipa` in the root.
 - The app has no real icon yet (the AppIcon set is empty). Add a 1024x1024 PNG to `Assets.xcassets/AppIcon.appiconset` and reference it in Contents.json.
 - 2026-12-08: The user installed the IPA with their signing app and confirmed it runs on their iPhone (dark mode, showing "Hello, it works!"). The whole Windows-to-cloud-to-sideload pipeline is proven.
+
+## Secrets (the repo is PUBLIC)
+- `builder ios build` pushes every file that isn't git-ignored, including untracked ones, to a ref in the public repo. Git-ignore any secret file before building.
+- Anything compiled into the .ipa can be pulled out by whoever has the file. Never put database passwords or admin keys in the app. Keep them on a server or backend. Only public-safe keys belong in the app, such as a Supabase anon key with row-level security or a Firebase config with security rules.
+- Build-time values go in GitHub repo secrets (`gh secret set NAME -R amro1230/HelloItWorks`). Those are encrypted and masked in logs.
