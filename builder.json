@@ -1,0 +1,23 @@
+{
+  "project": "HelloItWorks",
+  "platform": "ios",
+  "github": {
+    "owner": "amro1230",
+    "repo": "HelloItWorks"
+  },
+  "provider": "github",
+  "codemagic": {},
+  "bitrise": {},
+  "ios": {
+    "path": ".",
+    "scheme": "HelloItWorks",
+    "bundleId": "com.example.helloitworks",
+    "configuration": "Release"
+  },
+  "flutter": {
+    "watch": {}
+  },
+  "reactNative": {},
+  "kmp": {},
+  "mobai": {}
+}
